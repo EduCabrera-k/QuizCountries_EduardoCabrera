@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_05d689cab34e2ab6ab6d62cb4b5707b7 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_05d689cab34e2ab6ab6d62cb4b5707b7" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_05d689cab34e2ab6ab6d62cb4b5707b7 = L.map(
+                "map_05d689cab34e2ab6ab6d62cb4b5707b7",
+                {
+                    center: [19.8301, -90.5349],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_5e067597c3977e93cedb96f9001243dc = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_5e067597c3977e93cedb96f9001243dc.addTo(map_05d689cab34e2ab6ab6d62cb4b5707b7);
+        
+    
+            var marker_4d85d0bebe041156e84d6c9ca6bd3de5 = L.marker(
+                [19.8505, -90.5373],
+                {
+}
+            ).addTo(map_05d689cab34e2ab6ab6d62cb4b5707b7);
+        
+    
+        var popup_6346ee233976487919004d9dfd5d2a6b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_189158a38051b7c7508a322717cd2c10 = $(`<div id="html_189158a38051b7c7508a322717cd2c10" style="width: 100.0%; height: 100.0%;"><b>Malecon de Campeche</b><br>     <img src="https://campeche.travel/wp-content/uploads/2020/01/malecon_campeche.jpg" width="300"><br>     Un hermoso paseo junto al mar con vistas panorámicas.</div>`)[0];
+                popup_6346ee233976487919004d9dfd5d2a6b.setContent(html_189158a38051b7c7508a322717cd2c10);
+            
+        
+
+        marker_4d85d0bebe041156e84d6c9ca6bd3de5.bindPopup(popup_6346ee233976487919004d9dfd5d2a6b)
+        ;
+
+        
+    
+    
+            marker_4d85d0bebe041156e84d6c9ca6bd3de5.bindTooltip(
+                `<div>
+                     Malecon de Campeche
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_94e88e056ff0fff2f07ddf355edb53ce = L.marker(
+                [19.8458, -90.5366],
+                {
+}
+            ).addTo(map_05d689cab34e2ab6ab6d62cb4b5707b7);
+        
+    
+        var popup_aed5c6e0e29f5e853922d2822f97ecf5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bc9bb020eeb47e74f0e990e39914ceb2 = $(`<div id="html_bc9bb020eeb47e74f0e990e39914ceb2" style="width: 100.0%; height: 100.0%;"><b>Catedral de Campeche</b><br>     <img src="https://campeche.travel/wp-content/uploads/2020/01/iglesia-catedral-2.jpg" width="300"><br>     Una impresionante catedral barroca en el centro histórico.</div>`)[0];
+                popup_aed5c6e0e29f5e853922d2822f97ecf5.setContent(html_bc9bb020eeb47e74f0e990e39914ceb2);
+            
+        
+
+        marker_94e88e056ff0fff2f07ddf355edb53ce.bindPopup(popup_aed5c6e0e29f5e853922d2822f97ecf5)
+        ;
+
+        
+    
+    
+            marker_94e88e056ff0fff2f07ddf355edb53ce.bindTooltip(
+                `<div>
+                     Catedral de Campeche
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_cae7c2eec70d6afffc086842e37b0d84 = L.marker(
+                [19.8246, -90.5684],
+                {
+}
+            ).addTo(map_05d689cab34e2ab6ab6d62cb4b5707b7);
+        
+    
+        var popup_cead54f7d1253568ecc240d998ec6e85 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_223231059fce96c4c8f38481d49cf2c6 = $(`<div id="html_223231059fce96c4c8f38481d49cf2c6" style="width: 100.0%; height: 100.0%;"><b>Fuerte de San Miguel</b><br>     <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/San_Miguel_Forth_Campeche.jpg/330px-San_Miguel_Forth_Campeche.jpg" width="300"><br>     Una fortaleza histórica con vistas al mar y museos.</div>`)[0];
+                popup_cead54f7d1253568ecc240d998ec6e85.setContent(html_223231059fce96c4c8f38481d49cf2c6);
+            
+        
+
+        marker_cae7c2eec70d6afffc086842e37b0d84.bindPopup(popup_cead54f7d1253568ecc240d998ec6e85)
+        ;
+
+        
+    
+    
+            marker_cae7c2eec70d6afffc086842e37b0d84.bindTooltip(
+                `<div>
+                     Fuerte de San Miguel
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>

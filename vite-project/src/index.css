@@ -1,0 +1,176 @@
+¿:root { 
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif; 
+  line-height: 1.5; 
+  font-weight: 400; 
+  color-scheme: light dark; 
+  color: rgb(255, 255, 255);
+  background-color: #2a2964; 
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale; 
+} 
+
+span {
+  font-size: 50px;
+  color: tomato;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center; 
+  align-items: center;  
+  min-height: 100vh;
+  text-align: center;
+  color: white;
+  background-color: #2e3257;
+
+background-image: 
+    linear-gradient(
+      135deg, 
+      rgba(255, 255, 255, 0.05) 25%, 
+      transparent 25%, 
+      transparent 50%, 
+      rgba(255, 255, 255, 0.05) 50%, 
+      rgba(255, 255, 255, 0.05) 75%, 
+      transparent 75%, 
+      transparent
+     
+    );
+
+  background-size: 450px 450px;
+}
+
+/* Contenedor principal del quiz */
+.quiz-container {
+  position: relative;
+  z-index: 2;
+  /*font-weight: 200;*/
+  background-color: #393F6E; 
+  border: 3px solid #393F6E;
+  border-radius: 50px;
+  padding: 30px 40px;
+  text-align: center;
+  min-width: 300px;
+}
+
+/* Indicadores de preguntas */
+.indicador {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  border-radius: 5px; /* rectangular con esquinas redondeadas */
+  background-color: #bac0e0;
+  color: black;
+  cursor: pointer;
+}
+
+.indicador.activo {
+  background: linear-gradient(45deg, #E65895, #BC6BE8);
+  color: white;
+  
+}
+
+.indicador.actual {
+  background: #FFD700;
+  color: black;
+}
+
+h2{
+  text-align: left;
+}
+
+.contenedor{
+  background-color: #393F6E; 
+  border-radius: 10px;
+  padding: 30px 40px;
+  text-align: center;
+  min-width: 300px;
+  width: 700px;
+  height: 600px;
+  /*border-image: linear-gradient(to bottom, #5a5698,tomato) 1;*/
+}
+
+/* Enlaces */
+a { 
+  font-weight: 500;
+  color: #646cff; 
+  text-decoration: inherit;
+} 
+
+a:hover { 
+  color: #535bf2; 
+}
+
+.felicitacion{
+  width: 150px;
+  height: 200px;
+  border-width: 5px;
+  border-style: solid;
+  border-image: linear-gradient(to bottom, #343964,tomato) 1;
+  border-radius: 20px;
+  padding: 20px;
+  background-color: #393F6E;
+  text-align: center;
+}
+
+.principal {
+  background-color: #343964; 
+  border: 4px solid #343964;
+  border-radius: 10px;
+  padding: 30px 40px;
+  text-align: center;
+  min-width: 300px;
+  width: 100px;
+  height: 125px;
+   border-image: linear-gradient(to bottom, #343964,tomato) 1;
+}
+
+/* Títulos */
+h1 { 
+  text-align: center;
+  font-size: 3.2em; 
+  line-height: 1.1; 
+  text-shadow: 
+    -1px -1px 0 black, 
+    1px -1px 0 black, 
+    -1px 1px 0 black, 
+    1px 1px 0 black; 
+} 
+
+/* Botones */
+button {
+  border-radius: 8px; 
+  border: 3px solid #393F6E; 
+  padding: 0.6em 1.2em; 
+  font-size: 1em; 
+  font-weight: normal; 
+  font-family: normal; 
+  background-color: #343964; 
+  cursor: pointer; 
+  transition: border-color 0.25s; 
+  color:white
+  
+} 
+
+button:focus, 
+button:focus-visible { 
+  outline: 4px auto -webkit-focus-ring-color; 
+}
+
+/* Adaptación a modo claro */
+@media (prefers-color-scheme: light) { 
+  :root { 
+    color: #213547; 
+  } 
+  a:hover { 
+    color: #747bff; 
+  } 
+  
+}
+
+
